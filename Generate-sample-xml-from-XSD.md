@@ -1,0 +1,1 @@
+Generate sample xml from XSD
