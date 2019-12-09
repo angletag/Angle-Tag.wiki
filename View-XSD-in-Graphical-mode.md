@@ -1,0 +1,1 @@
+View XSD in Graphical mode
