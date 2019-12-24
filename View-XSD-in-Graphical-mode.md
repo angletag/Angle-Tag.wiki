@@ -10,9 +10,9 @@
 ## Steps
 1. Access the URL in your browser https://angletag.herokuapp.com/
 ![home page](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/homePage.png)
-2. Open a xml file File->Open xm/xslt/xsd/xqy
+2. Open a xml file File->Open xm/xslt/xsd/xqy 
 ![Open file](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/openFile.PNG)
-3. load XSD in to the workspace
+3. load XSD in to the workspace or copy the xsd in the workspace1
 ![Copy XSD](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/xsd.PNG)
 4. Click XSD -> Viwe in Graph 
 ![Copy XSD](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/view-in-graph.PNG)
