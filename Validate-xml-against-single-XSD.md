@@ -1,1 +1,20 @@
-Validate xml with single and multiple XSD(s)
+**What is Validate against single XSD**
+   
+  If you want to validate your xml against an XSD ,
+
+**How it is done?**
+
+ Access the [angletag](https://angletag.herokuapp.com/),  Click on File->Open xm/xslt/xsd/xqy or copy the XML to workspace 1. Load the XSD in the workspace 2, now validate your xml
+
+
+## Steps
+1. Access the URL in your browser https://angletag.herokuapp.com/
+![home page](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/homePage.png)
+2. Open a xml file File->Open xm/xslt/xsd/xqy
+![Open file](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/openFile.PNG)
+4. load XML in to the workspace 1
+![Copy xml](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/LoadXmlInWSP1.PNG)
+4. load XSD in to the workspace 3 -> by clicking the choose button on right side or copy the xsd
+![Copy XSD](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/loadXSDinWS2.PNG)
+4. Click XSD -> Validate XML(Single xsd)
+![validate XSD](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/xsdValidationResult.PNG)
