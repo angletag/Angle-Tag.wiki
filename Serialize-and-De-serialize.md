@@ -4,7 +4,7 @@
 
 **How it is done?**
 
- Access the [angletag](https://angletag.herokuapp.com/), Copy the XML text in the work space as below or Open an xml from your local machine ( this will show the xml text in the work space) . Click on Code->serialize/DeSerialize .  this will serialize/deserialize teh xml 
+ Access the [angletag](https://angletag.herokuapp.com/), Copy the XML text in the work space as below or Open an xml from your local machine ( this will show the xml text in the work space) . Click on Code->serialize/DeSerialize .  this will serialize/deserialize the xml 
 
 ## Steps
 1. Access the URL in your browser https://angletag.herokuapp.com/
