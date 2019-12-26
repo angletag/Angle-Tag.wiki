@@ -14,7 +14,7 @@
 ![Open file](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/openFile.PNG)
 4. load XML in to the workspace 1
 ![Copy xml](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/LoadXmlInWSP1.PNG)
-4. load XSD in to the workspace 3 -> by clicking the choose : multiple xsd button on right side 
+4. load XSD in to the workspace 2 -> by clicking the choose : multiple xsd button on right side 
 ![Copy XSD](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/multiXsd.PNG)
 4. Click XSD -> Validate XML(Multiple xsd)
 ![validate XSD](https://github.com/angletag/angletag.github.io/blob/master/images/for%20wiki/xsdValidationResult.PNG)
